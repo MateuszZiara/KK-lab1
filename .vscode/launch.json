@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Cipher (szyfrowanie)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/Laboratorium1/bin/Debug/net9.0/Laboratorium1.dll",
+      "args": ["-e", "-i", "input.txt", "-o", "output.txt", "-k", "key.txt"],
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug Cipher (deszyfrowanie)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/Laboratorium1/bin/Debug/net9.0/Laboratorium1.dll",
+      "args": ["-d", "-i", "output.txt", "-o", "decrypted.txt", "-k", "key.txt"],
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
